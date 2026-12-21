@@ -1,5 +1,5 @@
 context:
-  version: "1.1.1"
+  version: "1.2.0"
 
 package:
   name: zarf
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/zarf-dev/zarf/archive/v${{ version }}.tar.gz
-  sha256: dd3a422265f10fb4bb50811089d0e17a43113d6fb3f8bf71914a9b959b635b7b
+  sha256: 18db448f712677b4e0381aa0069802ece9d9157611276a1ad80c4c71e0eb3e8c
 
 build:
   number: 0
